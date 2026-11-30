@@ -179,9 +179,6 @@ The following evidence was collected during dynamic testing.
 
 ### WebView and Deep Link Testing
 
-- WebView external URL loading.
-- HTTP and HTTPS URL testing.
-- External deep-link invocation.
 - <img width="407" height="855" alt="image" src="https://github.com/user-attachments/assets/ca0845a1-3131-4c87-bb73-c2e5c0d86a08" />
 
 - <img width="932" height="375" alt="image" src="https://github.com/user-attachments/assets/59946a68-5511-45be-b9a9-e8829ce578d8" />
@@ -189,15 +186,6 @@ The following evidence was collected during dynamic testing.
 - <img width="935" height="462" alt="image" src="https://github.com/user-attachments/assets/98e59cb3-9287-440a-a72e-78e082f9522c" />
 - <img width="938" height="402" alt="Screenshot 2026-11-22 132219" src="https://github.com/user-attachments/assets/728a7a13-ce7f-458c-a5b0-6dcc0d66b4c4" />
 - <img width="942" height="606" alt="Screenshot 2026-11-22 132136" src="https://github.com/user-attachments/assets/a7da5cda-668f-41ce-9713-9526aa098f9a" />
-
-
-
-### Exported Activities Testing
-
-| Evidence ID | Evidence File | Description |
-|---|---|---|
-| E-09 | `VA-02-SendMoney.png` | SendMoney activity launched externally. |
-| E-10 | `VA-02-ViewBalance.png` | ViewBalance activity launched externally and displaying an account balance. |
 
 - <img width="403" height="842" alt="Screenshot 2026-11-30 095012" src="https://github.com/user-attachments/assets/7ad02042-6ad4-4431-a4a1-0d4331bf7150" />
 - <img width="377" height="852" alt="Screenshot 2026-11-30 095034bb" src="https://github.com/user-attachments/assets/6dafb35f-5b3c-4e0e-9964-51f9ae0df043" />
