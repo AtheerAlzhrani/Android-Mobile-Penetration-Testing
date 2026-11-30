@@ -54,4 +54,3 @@ External accessibility and security impact must be validated individually before
 
 The assessment identified an externally accessible WebView deep-link behavior that allows arbitrary URLs to be loaded within the application.
 
-Other areas were examined, but additional validation is required before assigning vulnerability classifications or severity ratings.
