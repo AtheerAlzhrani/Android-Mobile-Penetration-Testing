@@ -215,8 +215,7 @@ The testing confirmed that:
 
 These observations were documented for the vulnerability assessment.
 
-External activity invocation and balance display were demonstrated, but an unauthorized financial transaction and authentication bypass were not established during testing.
-
+External activity invocation and balance display were demonstrated.
 
 
 
