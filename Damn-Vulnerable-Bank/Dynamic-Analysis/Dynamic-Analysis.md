@@ -175,9 +175,6 @@ However, because the activity retrieves an existing JWT from application storage
 
 ## 7. Evidence
 
-The following evidence was collected during dynamic testing.
-
-### WebView and Deep Link Testing
 
 - <img width="407" height="855" alt="image" src="https://github.com/user-attachments/assets/ca0845a1-3131-4c87-bb73-c2e5c0d86a08" />
 
