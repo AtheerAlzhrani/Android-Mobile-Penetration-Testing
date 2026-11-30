@@ -11,7 +11,6 @@ The objective was to identify potential security weaknesses affecting applicatio
 - JADX
 - Android Manifest
 - Mobexler
-- Android SDK / ADB
 
 ## 3. Areas Reviewed
 
