@@ -10,20 +10,8 @@ Dynamic analysis was performed on the Damn Vulnerable Bank (DVBA) Android applic
 **Testing Environment:** Mobexler  
 **Tools:** Burp Suite, ADB, Frida, Objection
 
-## 2. Environment Setup
 
-The testing environment was prepared to support Android application security testing.
-
-Activities performed:
-
-- Configured the rooted Android testing device.
-- Established ADB connectivity.
-- Configured Burp Suite as the device's HTTP proxy.
-- Installed and configured Frida Server and Objection.
-- Verified application installation and execution.
-- Established communication between the testing environment and Android device.
-
-## 3. Network Traffic Analysis
+## 2. Network Traffic Analysis
 
 Burp Suite was used to intercept and inspect application network traffic.
 
@@ -37,7 +25,7 @@ Testing activities included:
 
 An observation was made that some API responses returned HTTP 200 while the JSON response contained an application-level error status.
 
-## 4. API Security Testing
+## 3. API Security Testing
 
 Selected API functionality was examined during dynamic testing.
 
@@ -54,7 +42,7 @@ Beneficiary management was also tested by submitting multiple accounts. No enfor
 
 Further validation against application business requirements would be necessary before classifying this behavior as a vulnerability.
 
-## 5. Custom Encryption Analysis
+## 4. Custom Encryption Analysis
 
 A custom encoding and obfuscation implementation was identified during application testing.
 
@@ -70,7 +58,7 @@ A Python script was developed to reproduce the encoding and decoding process and
 
 The implementation provides obfuscation rather than secure encryption. A hardcoded XOR key can be extracted through application reverse engineering, making the mechanism unsuitable for protecting sensitive information.
 
-## 6. WebView and Deep Link Testing
+## 5. WebView and Deep Link Testing
 
 ### Affected Component
 
@@ -116,9 +104,9 @@ The full security impact, including potential access to sensitive native functio
 - Disable JavaScript when it is not required.
 - Avoid exposing unnecessary native functionality to WebView content.
 
-## 7. Exported Activities Testing
+## 6. Exported Activities Testing
 
-### 7.1 Overview
+### 6.1 Overview
 
 The AndroidManifest.xml identified two activities explicitly configured with:
 
@@ -131,7 +119,7 @@ The affected activities were:
 
 Neither activity declares an activity-level permission in the inspected manifest.
 
-### 7.2 SendMoney Activity
+### 6.2 SendMoney Activity
 
 **Component:** `com.app.damnvulnerablebank.SendMoney`
 
@@ -153,7 +141,7 @@ Source-code analysis also identified a biometric authentication mechanism. The t
 
 External activity invocation was confirmed. However, bypassing biometric authentication or completing an unauthorized financial transaction was not demonstrated.
 
-### 7.3 ViewBalance Activity
+### 6.3 ViewBalance Activity
 
 **Component:** `com.app.damnvulnerablebank.ViewBalance`
 
@@ -176,7 +164,7 @@ External invocation and balance display were confirmed.
 
 However, because the activity retrieves an existing JWT from application storage, the test does not independently establish that an unauthenticated user without a valid session can access another user's financial information.
 
-### 7.4 Security Recommendations
+### 6.4 Security Recommendations
 
 - Review all exported activities and disable external access where unnecessary.
 - Implement appropriate access controls for sensitive application components.
@@ -185,7 +173,7 @@ However, because the activity retrieves an existing JWT from application storage
 - Ensure financial operations require appropriate authorization.
 - Avoid relying exclusively on client-side biometric controls.
 
-## 8. Evidence
+## 7. Evidence
 
 The following evidence was collected during dynamic testing.
 
@@ -215,7 +203,7 @@ The following evidence was collected during dynamic testing.
 - <img width="377" height="852" alt="Screenshot 2026-11-30 095034bb" src="https://github.com/user-attachments/assets/6dafb35f-5b3c-4e0e-9964-51f9ae0df043" />
 
 
-## 9. Current Findings and Observations
+## 8. Current Findings and Observations
 
 | Area | Observation | Status |
 |---|---|---|
@@ -230,7 +218,7 @@ The following evidence was collected during dynamic testing.
 | Transaction Authorization | Biometric authentication identified in transfer flow | Reviewed; bypass not demonstrated |
 | Unauthorized Transfer | No unauthorized transaction demonstrated | Not established |
 
-## 10. Conclusion
+## 9. Conclusion
 
 Dynamic analysis provided insight into the application's runtime behavior, network communication, API functionality, custom encoding implementation, exported activities, and WebView deep-link handling.
 
