@@ -106,6 +106,7 @@ The findings were used to guide dynamic testing and vulnerability assessment.
 
 - <img width="835" height="927" alt="image" src="https://github.com/user-attachments/assets/2252c13d-2362-4033-a855-c91ab4991272" />
 - <img width="680" height="202" alt="image" src="https://github.com/user-attachments/assets/3969efce-5115-4604-9c05-3b85265f880f" />
+- <img width="950" height="810" alt="Screenshot 2026-11-30 094312" src="https://github.com/user-attachments/assets/9491f540-54e4-4ce9-ba69-b9423af0c293" />
 - <img width="937" height="387" alt="image" src="https://github.com/user-attachments/assets/89642e51-2939-45e6-988a-1173862fb67d" />
 - <img width="786" height="505" alt="image" src="https://github.com/user-attachments/assets/4420ada4-cdb5-4215-a6fc-03f359692e07" />
 - <img width="931" height="767" alt="image" src="https://github.com/user-attachments/assets/ca05b5f3-04ca-45db-a3cf-7c133e6b4986" />
