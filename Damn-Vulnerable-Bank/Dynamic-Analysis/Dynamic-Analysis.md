@@ -200,8 +200,7 @@ However, because the activity retrieves an existing JWT from application storage
 | WebView Deep Link | External URL loading confirmed | Confirmed |
 | Exported Activities | SendMoney and ViewBalance launched externally | Confirmed |
 | Financial Information | Account balance displayed through external activity invocation | Confirmed |
-| Transaction Authorization | Biometric authentication identified in transfer flow | Reviewed; bypass not demonstrated |
-| Unauthorized Transfer | No unauthorized transaction demonstrated | Not established |
+
 
 ## 9. Conclusion
 
