@@ -9,8 +9,8 @@ This assessment consolidates the security observations identified during static 
 ### VA-01 — Unvalidated Deep Link URL Loading in WebView
 
 **Affected Component:** CurrencyRates  
-**Status:** Behavior confirmed; impact assessment incomplete  
-**Severity:** Provisional; not finalized
+**Status:** Behavior confirmed
+
 
 **Observations:**
 - The activity is registered to handle HTTP and HTTPS deep links associated with `xe.com`.
