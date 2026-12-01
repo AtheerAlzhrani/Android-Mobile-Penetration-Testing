@@ -186,6 +186,7 @@ However, because the activity retrieves an existing JWT from application storage
 
 - <img width="403" height="842" alt="Screenshot 2026-11-30 095012" src="https://github.com/user-attachments/assets/7ad02042-6ad4-4431-a4a1-0d4331bf7150" />
 - <img width="377" height="852" alt="Screenshot 2026-11-30 095034bb" src="https://github.com/user-attachments/assets/6dafb35f-5b3c-4e0e-9964-51f9ae0df043" />
+- <img width="947" height="55" alt="image" src="https://github.com/user-attachments/assets/90a78cd7-f6f5-48a1-b951-aeafb17401e9" />
 
 
 ## 8. Current Findings and Observations
