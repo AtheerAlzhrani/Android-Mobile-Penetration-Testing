@@ -201,6 +201,40 @@ However, because the activity retrieves an existing JWT from application storage
 | Exported Activities | SendMoney and ViewBalance launched externally | Confirmed |
 | Financial Information | Account balance displayed through external activity invocation | Confirmed |
 
+ ## Runtime Inspection Using Frida and Objection
+
+Frida and Objection were used to perform runtime inspection of the Damn Vulnerable Bank application.
+
+### Activities Performed
+
+- Attached Objection to the running application.
+- Enumerated application activities.
+- Inspected methods in the `SendMoney` and `ViewBalance` classes.
+- Registered a method hook on `ViewBalance.onCreate()` to monitor its execution.
+
+### Observations
+
+The hook registration command was accepted successfully by Objection. However, method execution interception was not confirmed.
+
+During testing, the Activity was relaunched using ADB, but no clear method invocation output appeared in the Objection console.
+
+Burp Suite was also temporarily disconnected, preventing verification of the associated API communication.
+
+### Current Status
+
+- Runtime attachment: Successful.
+- Activity enumeration: Successful.
+- Method inspection: Successful.
+- Hook registration: Successful.
+- Hook execution: Not confirmed.
+- API traffic verification: Pending.
+
+### Next Steps
+
+- Restore the Burp proxy connection.
+- Register the hook before launching the Activity.
+- Recreate the Activity and verify method execution.
+- Correlate runtime observations with API traffic in Burp Suite.
 
 ## 9. Conclusion
 
