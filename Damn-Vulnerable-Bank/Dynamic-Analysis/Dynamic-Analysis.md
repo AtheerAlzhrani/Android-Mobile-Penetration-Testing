@@ -229,12 +229,6 @@ Burp Suite was also temporarily disconnected, preventing verification of the ass
 - Hook execution: Not confirmed.
 - API traffic verification: Pending.
 
-### Next Steps
-
-- Restore the Burp proxy connection.
-- Register the hook before launching the Activity.
-- Recreate the Activity and verify method execution.
-- Correlate runtime observations with API traffic in Burp Suite.
 
 ## 9. Conclusion
 
