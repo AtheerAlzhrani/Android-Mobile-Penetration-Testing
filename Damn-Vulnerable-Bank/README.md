@@ -22,4 +22,3 @@ Damn Vulnerable Bank (DVB) is an intentionally vulnerable Android application de
 - Static Analysis
 - Dynamic Analysis
 - Vulnerability Assessment
-- Findings Documentation
