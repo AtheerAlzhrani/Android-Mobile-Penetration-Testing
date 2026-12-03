@@ -69,14 +69,17 @@ Host: httpbin.io
 User-Agent: okhttp/4.9.0
 Connection: keep-alive
 ```
+<img width="922" height="487" alt="image" src="https://github.com/user-attachments/assets/060a4f01-5d3a-41f4-99f7-bb5c7a08d4f4" />
+<img width="1524" height="3098" alt="IMG_8526" src="https://github.com/user-attachments/assets/dc4d8d03-bb01-4e92-ae3f-7da7710c557d" />
 
+ 
 ## Result
 
 **Status: Passed**
 
 Successfully intercepted the AllSafe HTTPS request through Burp Suite after modifying the application's debug network security configuration and rebuilding, signing and reinstalling the APK.
 
-Note: The individual contribution of the Frida hook was not independently verified.
+
 
 ## Security Recommendations
 
