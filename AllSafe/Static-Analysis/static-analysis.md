@@ -22,10 +22,10 @@ The AndroidManifest.xml file was reviewed to identify application configurations
 
 | Configuration | Observed Value | Security Consideration |
 |---|---|---|
-| `android:debuggable` | `true` | Debugging is enabled. Investigate whether this exposes sensitive application functionality. |
+| `android:debuggable` | `true` | Debugging is enabled, potentially exposing debugging functionality. |
 | `android:allowBackup` | `true` | Application data may be eligible for backup, depending on Android version and backup rules. |
 | `android:requestLegacyExternalStorage` | `true` | Legacy external storage behavior is requested. |
-| `android:networkSecurityConfig` | Configured | Requires further inspection of the referenced XML configuration. |
+| `android:networkSecurityConfig` | Configured | Requires inspection of the referenced XML configuration. |
 
 ### Exported Components
 
@@ -85,72 +85,4 @@ The following implementations were observed:
 
 ### Security Considerations
 
-- AES ECB mode does not provide semantic security for repeated plaintext blocks.
-- A hardcoded encryption key can be extracted through reverse engineering.
-- MD5 is unsuitable for password storage.
-- `java.util.Random` is not appropriate for security-sensitive random values.
-
-Further analysis is required to trace the use of these methods and determine their practical impact.
-
-## 5. Arbitrary Code Execution – Plugin Loading
-
-### Vulnerable Class
-
-`infosecadventures.allsafe.ArbitraryCodeExecution`
-
-The `invokePlugins()` method enumerates installed packages and attempts to load a plugin class from packages whose names start with:
-
-```java
-"infosecadventures.allsafe"
-```
-
-The relevant implementation:
-
-```java
-Context packageContext =
-    createPackageContext(packageName, 3);
-
-packageContext.getClassLoader()
-    .loadClass("infosecadventures.allsafe.plugin.Loader")
-    .getMethod("loadPlugin", new Class[0])
-    .invoke(null, new Object[0]);
-```
-
-### Security Observations
-
-1. Installed packages are enumerated.
-2. Package names are checked using a prefix comparison.
-3. A package context is created.
-4. The application class loader loads the plugin class.
-5. Reflection invokes the `loadPlugin()` method.
-6. No plugin signing-certificate verification is visible in this method.
-
-### Potential Impact
-
-An untrusted application with a matching package-name prefix may be treated as a trusted plugin source.
-
-This creates a potential arbitrary code execution vulnerability within the AllSafe application process.
-
-The behavior was subsequently validated using a separate Proof of Concept application during dynamic analysis.
-
-## 6. External APK Loading
-
-The `invokeUpdate()` method also contains a separate dynamic code-loading mechanism.
-
-It checks for:
-
-```text
-/sdcard/Download/allsafe_updater.apk
-```
-
-If the file exists, the application uses `DexClassLoader` to load:
-
-```text
-infosecadventures.allsafe.updater.VersionCheck
-```
-
-### Security Considerations
-
-Loading executable code from shared external storage without appropriate integrity and authenticity verification can expose the application to code tampering.
-
-This is a separate investigation
+- AES ECB mode does not
