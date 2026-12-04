@@ -39,6 +39,14 @@ This directory contains screenshots and supporting evidence collected during the
 | `F-04-plugin-loading-code.png` | JADX source code showing the plugin-loading mechanism. |
 | `F-04-poc-execution-logcat.png` | Logcat output confirming successful PoC execution. |
 
+### F-05 – Certificate Pinning Bypass
+
+| Evidence | Description |
+|---|---|
+| `F-05-certificate-pinning-source.png` | Decompiled source code showing the OkHttp CertificatePinner configuration. |
+| `F-05-frida-pinning-hook.png` | Frida console showing successful installation of the certificate pinning bypass hook. |
+| `F-05-burp-https-interception.png` | Burp Suite capture showing the intercepted HTTPS request to `httpbin.io` after modifying the app's network security configuration. |
+
 ### F-07 – Insecure Broadcast Receiver
 
 | Evidence | Description |
