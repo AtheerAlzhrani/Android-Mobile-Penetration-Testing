@@ -54,10 +54,12 @@ This directory contains screenshots and supporting evidence collected during the
 | `F-07-external-broadcast-command.png` | ADB command used to send an external broadcast to the receiver. |
 | `F-07-broadcast-request-burp.png` | Burp Suite capture showing the HTTP request triggered by the external broadcast. |
 | `F-07-broadcast-logcat.png` | Logcat output showing the constructed request URL. |
+| `F-07-broadcast-success.png` | AllSafe challenge displaying the success message after triggering the exported broadcast receiver. |
 
 <img width="1527" height="165" alt="Screenshot 2026-12-04 194549" src="https://github.com/user-attachments/assets/a0cea3f9-54ca-4969-b2af-b2fb1e459a51" />
 <img width="1322" height="96" alt="Screenshot 2026-12-04 193603" src="https://github.com/user-attachments/assets/4d1bb310-a089-4ca2-abb6-1931c87ee4ca" />
 <img width="866" height="103" alt="Screenshot 2026-12-04 194446" src="https://github.com/user-attachments/assets/20897f72-2f8c-4af2-9600-8bf84a643a67" />
+<img width="426" height="856" alt="Screenshot 2026-12-04 200850" src="https://github.com/user-attachments/assets/8572b7c8-dbbb-442c-805d-8086cc82c2be" />
 
 
 ### F-08 – Deep Link Exploitation
