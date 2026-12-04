@@ -80,57 +80,7 @@ AllSafe/
 | 11 | Smali Patching | Successfully demonstrated |
 | 12 | Native Library Analysis | Successfully demonstrated |
 
-## Recent Work
 
-### Challenge 7 – Insecure Broadcast Receiver
-
-- Identified an exported broadcast receiver in the application manifest.
-- Analyzed the receiver's handling of externally supplied Intent extras.
-- Triggered the receiver using an external ADB broadcast.
-- Observed the generated HTTP request using Burp Suite.
-- Captured evidence of the externally triggered request.
-
-### Challenge 8 – Deep Link Exploitation
-
-- Inspected the exported deep-link activity and its intent filters.
-- Analyzed the deep-link parameter handling.
-- Identified the key used by the challenge.
-- Triggered the activity using an `allsafe://` deep link.
-- Verified the challenge behavior.
-
-### Challenge 9 – SQL Injection
-
-- Investigated the SQL injection challenge.
-- Tested the relevant application input and database interaction.
-- Successfully demonstrated the challenge.
-
-### Challenge 10 – Vulnerable WebView
-
-- Inspected the application's WebView implementation.
-- Investigated its URL and input handling.
-- Successfully demonstrated the challenge.
-
-### Challenge 11 – Smali Patching
-
-- Located the relevant application logic in Smali code.
-- Modified the firewall state from `INACTIVE` to `ACTIVE`.
-- Rebuilt and aligned the modified APK.
-- Signed and installed the modified APK on Android.
-- Verified the modified application behavior.
-
-### Challenge 12 – Native Library Analysis
-
-- Identified native libraries for multiple Android architectures.
-- Inspected `libnative_library.so` using ELF symbol analysis.
-- Identified native functions including:
-  - `checkPass`
-  - `hardcoreEncryption`
-  - `jstring2string`
-  - `Java_infosecadventures_allsafe_challenges_NativeLibrary_checkPassword`
-- Analyzed the Smali implementation to identify the JNI method invocation.
-- Used Frida to hook `NativeLibrary.checkPassword(String)`.
-- Configured the hook to return `true` and bypass native password validation.
-- Verified the challenge behavior.
 
 ## Findings Summary
 
