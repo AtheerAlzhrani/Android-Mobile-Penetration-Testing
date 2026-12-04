@@ -43,18 +43,22 @@ This directory contains screenshots and supporting evidence collected during the
 
 | Evidence | Description |
 |---|---|
-| `F-05-certificate-pinning-source.png` | Decompiled source code showing the OkHttp CertificatePinner configuration. |
-| `F-05-frida-pinning-hook.png` | Frida console showing successful installation of the certificate pinning bypass hook. |
 | `F-05-burp-https-interception.png` | Burp Suite capture showing the intercepted HTTPS request to `httpbin.io` after modifying the app's network security configuration. |
+<img width="922" height="488" alt="Screenshot 2026-12-03 143433" src="https://github.com/user-attachments/assets/e06b7221-709c-4a8f-ba88-368121746f99" />
+
 
 ### F-07 – Insecure Broadcast Receiver
 
 | Evidence | Description |
 |---|---|
-| `F-07-exported-receiver-manifest.png` | AndroidManifest.xml showing the exported broadcast receiver. |
 | `F-07-external-broadcast-command.png` | ADB command used to send an external broadcast to the receiver. |
 | `F-07-broadcast-request-burp.png` | Burp Suite capture showing the HTTP request triggered by the external broadcast. |
 | `F-07-broadcast-logcat.png` | Logcat output showing the constructed request URL. |
+
+<img width="1527" height="165" alt="Screenshot 2026-12-04 194549" src="https://github.com/user-attachments/assets/a0cea3f9-54ca-4969-b2af-b2fb1e459a51" />
+<img width="1322" height="96" alt="Screenshot 2026-12-04 193603" src="https://github.com/user-attachments/assets/4d1bb310-a089-4ca2-abb6-1931c87ee4ca" />
+<img width="866" height="103" alt="Screenshot 2026-12-04 194446" src="https://github.com/user-attachments/assets/20897f72-2f8c-4af2-9600-8bf84a643a67" />
+
 
 ### F-08 – Deep Link Exploitation
 
