@@ -69,6 +69,7 @@ This directory contains screenshots and supporting evidence collected during the
 | `F-08-hardcoded-deeplink-key.png` | Decompiled resources showing the hardcoded Deep Link key. |
 | `F-08-deeplink-exploitation.png` | ADB command demonstrating external invocation of the Deep Link activity. |
 | `F-08-deeplink-success.png` | AllSafe challenge displaying the success message after providing the correct key. |
+
 <img width="1296" height="316" alt="Screenshot 2026-12-04 201040" src="https://github.com/user-attachments/assets/8faeb22b-1c7d-41e8-ad1c-97124931210b" />
 <img width="382" height="852" alt="Screenshot 2026-12-04 204107hhhhh" src="https://github.com/user-attachments/assets/1a2fddcc-600e-49a9-98b1-72ea9f58dca6" />
 
@@ -77,6 +78,7 @@ This directory contains screenshots and supporting evidence collected during the
 | Evidence | Description |
 |---|---|
 | `F-09-sql-injection-result.png` | Application output demonstrating the test result. |
+
 <img width="395" height="838" alt="Screenshot 2026-12-04 201856" src="https://github.com/user-attachments/assets/e34bc10b-1117-4d28-b4ce-3523a4e09180" />
 
 
@@ -93,6 +95,7 @@ This directory contains screenshots and supporting evidence collected during the
 | Evidence | Description |
 |---|---|
 | `F-11-patched-app-result.png` | Application output after installing the patched APK. |
+
 <img width="382" height="852" alt="Screenshot 2026-12-04 204107" src="https://github.com/user-attachments/assets/05a56aa4-be1e-4726-ab19-546296cbbd40" />
 
 
@@ -102,5 +105,6 @@ This directory contains screenshots and supporting evidence collected during the
 |---|---|
 
 | `F-12-native-challenge-result.png` | Evidence of the native library challenge result. |
+
 <img width="382" height="852" alt="Screenshot 2026-12-04 204107" src="https://github.com/user-attachments/assets/58f130d6-6fec-44b4-84b7-e1a8ddec7fd5" />
 
