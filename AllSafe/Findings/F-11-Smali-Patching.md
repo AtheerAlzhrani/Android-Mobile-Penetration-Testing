@@ -58,13 +58,6 @@ Client-side security checks should therefore not be treated as trusted authoriza
 - Consider application integrity verification where appropriate.
 - Protect sensitive operations independently of client-side logic.
 
-## Evidence
-
-| Evidence | Description |
-|---|---|
-| `F-11-original-smali-code.png` | Original Smali code before modification. |
-| `F-11-modified-smali-code.png` | Modified Smali code showing the applied patch. |
-| `F-11-patched-app-result.png` | Application output after installing the modified APK. |
 
 ## Status
 
