@@ -45,19 +45,22 @@ The vulnerability was successfully demonstrated by testing the receiver's intera
 Broadcast testing can be performed using:
 
 ```bash
-adb shell am broadcast -a <ACTION>
+adb -s 172.20.10.3:33645 shell am broadcast \
+-a infosecadventures.allsafe.action.PROCESS_NOTE \
+-n infosecadventures.allsafe/infosecadventures.allsafe.challenges.NoteReceiver \
+--es server prod.allsafe.infosecadventures.io \
+--es note ExternalBroadcastTest \
+--es notification_message "External Broadcast Test"
 ```
 
-Replace `<ACTION>` with the action identified during static analysis.
+
 
 **Observed Behavior:** Document the receiver's actual response and the unauthorized functionality demonstrated during testing.
 
 ## Evidence
 
-```text
-Evidence/
-└── F-07-Insecure-Broadcast-Receiver.png
-```
+<img width="1322" height="96" alt="Screenshot 2026-12-04 193603" src="https://github.com/user-attachments/assets/c05eba11-9893-448d-a135-f64306840b0f" />
+
 
 ## Security Impact
 
