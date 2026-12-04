@@ -66,39 +66,41 @@ This directory contains screenshots and supporting evidence collected during the
 
 | Evidence | Description |
 |---|---|
-| `F-08-exported-deeplink-activity.png` | AndroidManifest.xml showing the exported DeepLinkTask activity and its intent filters. |
 | `F-08-hardcoded-deeplink-key.png` | Decompiled resources showing the hardcoded Deep Link key. |
 | `F-08-deeplink-exploitation.png` | ADB command demonstrating external invocation of the Deep Link activity. |
 | `F-08-deeplink-success.png` | AllSafe challenge displaying the success message after providing the correct key. |
+<img width="1296" height="316" alt="Screenshot 2026-12-04 201040" src="https://github.com/user-attachments/assets/8faeb22b-1c7d-41e8-ad1c-97124931210b" />
+<img width="382" height="852" alt="Screenshot 2026-12-04 204107hhhhh" src="https://github.com/user-attachments/assets/1a2fddcc-600e-49a9-98b1-72ea9f58dca6" />
 
 ### F-09 – SQL Injection
 
 | Evidence | Description |
 |---|---|
-| `F-09-sql-injection-source.png` | Source code showing the SQL query construction and input handling. |
-| `F-09-sql-injection-test.png` | Evidence of the SQL injection test. |
 | `F-09-sql-injection-result.png` | Application output demonstrating the test result. |
+<img width="395" height="838" alt="Screenshot 2026-12-04 201856" src="https://github.com/user-attachments/assets/e34bc10b-1117-4d28-b4ce-3523a4e09180" />
+
 
 ### F-10 – Vulnerable WebView
 
 | Evidence | Description |
 |---|---|
-| `F-10-webview-configuration.png` | Source code showing the WebView configuration. |
-| `F-10-webview-exploitation.png` | Evidence demonstrating the WebView security issue. |
 | `F-10-webview-result.png` | Application output confirming the test result. |
+<img width="403" height="812" alt="Screenshot 2026-12-04 202447" src="https://github.com/user-attachments/assets/8ab4d1ac-1b10-43e3-ad20-65070ff72459" />
+
 
 ### F-11 – Smali Patching
 
 | Evidence | Description |
 |---|---|
-| `F-11-original-smali-code.png` | Original Smali code before modification. |
-| `F-11-modified-smali-code.png` | Modified Smali code showing the applied patch. |
 | `F-11-patched-app-result.png` | Application output after installing the patched APK. |
+<img width="382" height="852" alt="Screenshot 2026-12-04 204107" src="https://github.com/user-attachments/assets/05a56aa4-be1e-4726-ab19-546296cbbd40" />
+
 
 ### F-12 – Native Library Analysis
 
 | Evidence | Description |
 |---|---|
-| `F-12-native-library-files.png` | Extracted native library files from the APK. |
-| `F-12-native-library-analysis.png` | Analysis of native library functions and strings. |
+
 | `F-12-native-challenge-result.png` | Evidence of the native library challenge result. |
+<img width="382" height="852" alt="Screenshot 2026-12-04 204107" src="https://github.com/user-attachments/assets/58f130d6-6fec-44b4-84b7-e1a8ddec7fd5" />
+
