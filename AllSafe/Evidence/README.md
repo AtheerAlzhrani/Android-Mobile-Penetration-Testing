@@ -20,7 +20,8 @@ This directory contains screenshots and supporting evidence collected during the
 
 ### F-03 – Root Detection Bypass
 <img width="743" height="278" alt="Screenshot 2026-12-02 103647" src="https://github.com/user-attachments/assets/67a5c7af-e70c-4086-9ab3-e47534eeb857" />
-<img width="1725" height="3647" alt="image" src="https://github.com/user-attachments/assets/5fbeb40d-7abf-4626-9413-f0a8cd07eace" />
+<img width="1177" height="175" alt="image" src="https://github.com/user-attachments/assets/87042a0a-a54c-4abf-9a38-4aa091ee6381" />
+
 
 | Evidence | Description |
 |---|---|
