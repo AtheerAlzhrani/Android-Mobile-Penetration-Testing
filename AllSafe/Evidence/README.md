@@ -38,3 +38,52 @@ This directory contains screenshots and supporting evidence collected during the
 | `F-04-plugin-loading-code.png` | JADX source code showing the plugin-loading mechanism. |
 | `F-04-poc-execution-logcat.png` | Logcat output confirming successful PoC execution. |
 
+### F-07 – Insecure Broadcast Receiver
+
+| Evidence | Description |
+|---|---|
+| `F-07-exported-receiver-manifest.png` | AndroidManifest.xml showing the exported broadcast receiver. |
+| `F-07-external-broadcast-command.png` | ADB command used to send an external broadcast to the receiver. |
+| `F-07-broadcast-request-burp.png` | Burp Suite capture showing the HTTP request triggered by the external broadcast. |
+| `F-07-broadcast-logcat.png` | Logcat output showing the constructed request URL. |
+
+### F-08 – Deep Link Exploitation
+
+| Evidence | Description |
+|---|---|
+| `F-08-exported-deeplink-activity.png` | AndroidManifest.xml showing the exported DeepLinkTask activity and its intent filters. |
+| `F-08-hardcoded-deeplink-key.png` | Decompiled resources showing the hardcoded Deep Link key. |
+| `F-08-deeplink-exploitation.png` | ADB command demonstrating external invocation of the Deep Link activity. |
+| `F-08-deeplink-success.png` | AllSafe challenge displaying the success message after providing the correct key. |
+
+### F-09 – SQL Injection
+
+| Evidence | Description |
+|---|---|
+| `F-09-sql-injection-source.png` | Source code showing the SQL query construction and input handling. |
+| `F-09-sql-injection-test.png` | Evidence of the SQL injection test. |
+| `F-09-sql-injection-result.png` | Application output demonstrating the test result. |
+
+### F-10 – Vulnerable WebView
+
+| Evidence | Description |
+|---|---|
+| `F-10-webview-configuration.png` | Source code showing the WebView configuration. |
+| `F-10-webview-exploitation.png` | Evidence demonstrating the WebView security issue. |
+| `F-10-webview-result.png` | Application output confirming the test result. |
+
+### F-11 – Smali Patching
+
+| Evidence | Description |
+|---|---|
+| `F-11-original-smali-code.png` | Original Smali code before modification. |
+| `F-11-modified-smali-code.png` | Modified Smali code showing the applied patch. |
+| `F-11-patched-app-result.png` | Application output after installing the patched APK. |
+
+### F-12 – Native Library Analysis
+
+| Evidence | Description |
+|---|---|
+| `F-12-native-library-files.png` | Extracted native library files from the APK. |
+| `F-12-native-library-analysis.png` | Analysis of native library functions and strings. |
+| `F-12-native-challenge-result.png` | Evidence of the native library challenge result. |
