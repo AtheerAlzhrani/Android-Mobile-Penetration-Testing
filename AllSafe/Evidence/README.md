@@ -87,7 +87,8 @@ This directory contains screenshots and supporting evidence collected during the
 | Evidence | Description |
 |---|---|
 | `F-10-webview-result.png` | Application output confirming the test result. |
-<img width="403" height="812" alt="Screenshot 2026-12-04 202447" src="https://github.com/user-attachments/assets/8ab4d1ac-1b10-43e3-ad20-65070ff72459" />
+
+<img width="402" height="812" alt="Screenshot 2026-12-04 202447bbbbb" src="https://github.com/user-attachments/assets/4325f125-a8be-4b5c-bd6f-d1015964efb3" />
 
 
 ### F-11 – Smali Patching
@@ -106,5 +107,5 @@ This directory contains screenshots and supporting evidence collected during the
 
 | `F-12-native-challenge-result.png` | Evidence of the native library challenge result. |
 
-<img width="382" height="852" alt="Screenshot 2026-12-04 204107" src="https://github.com/user-attachments/assets/58f130d6-6fec-44b4-84b7-e1a8ddec7fd5" />
+<img width="457" height="65" alt="image" src="https://github.com/user-attachments/assets/e7a613f5-ed64-4353-8d63-3aca1275c398" />
 
