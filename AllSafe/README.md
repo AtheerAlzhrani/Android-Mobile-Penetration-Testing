@@ -22,7 +22,6 @@ The assessment focuses on static analysis, dynamic analysis, reverse engineering
 
 | Component | Tool |
 |---|---|
-
 | Testing VM | Mobexler |
 | Target Platform | Android |
 | Static Analysis | JADX, Apktool |
